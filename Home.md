@@ -30,6 +30,10 @@ Welcome to the ParalelniPolis-decentralized wiki!
 
 [[How to run the Institute of Cryptoanarchy]]
 
+[[Parallel Polis Club]]
+
+[[Common event formats]]
+
 ## Makerslab
 
 [[How to run Makerslab]]
