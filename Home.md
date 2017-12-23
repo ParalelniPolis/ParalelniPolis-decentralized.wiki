@@ -41,3 +41,11 @@ CryptoLab is a hackerspace. Head over to [Hackerspaces documentation](https://wi
 ## General recommendations
 
 [[Creative Commons music]]
+
+[[Visual identity]]
+
+[[Naming]]
+
+[[Public Relations]]
+
+[[Bitcoin/Crypto ATMs]]
