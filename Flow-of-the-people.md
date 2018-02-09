@@ -8,7 +8,7 @@ We believe that it is more about finding the right people than about persuading 
 
 ## The public
 
-There are two ways the general public can learn about the existence of Paralelni Polis. They either come to [[Bitcoin Coffee]] (attending a meeting with someone else, or just by noticing it from the street and coming in) or from the media through PR activites.
+There are two ways the general public can learn about the existence of Paralelni Polis. They either come to [[Bitcoin Coffee]] (attending a meeting with someone else, or just by noticing it from the street and coming in) or from the media through PR activities.
 
 For the cafeteria, the goal is to show people the existence of these parallel options. The most noticeable part is that they can only pay with cryptocurrencies, so they have to learn about this aspect, but there are other aspects: we only play creative commons music, 3D printed objects around, artwork related to parallel world, information about how we protect privacy, etc.
 
