@@ -16,7 +16,7 @@ An [Installfest](https://en.wikipedia.org/wiki/Linux_user_group#Installfests) (a
 
 It is generally an advocacy and community-building event, where novices bring their computers along with their preferred operating system installation disks to the location of the installfest, and experienced users help them in getting started and troubleshooting problems. 
 
-### Cryptoparty
+## Cryptoparty
 
 A [CryptoParty](https://www.cryptoparty.in/learn/links) is a decentralized movement with events happening all over the world. The goal is to pass on knowledge about protecting yourself in the digital space. This can include encrypted communication, preventing being tracked while browsing the web, and general security advice regarding computers and smartphones.
 
