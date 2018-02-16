@@ -28,3 +28,6 @@ A [lightning talk](https://en.wikipedia.org/wiki/Lightning_talk) is a very short
 
 Bring your infectious enthusiasm to an audience with a short attention span! Discuss a program, system or technique! Pitch your projects and ideas! Whatever you bring, make it quick!
 
+## Crypto Flea market
+
+Run your own decentralized crypto market? Accept only cryptos, help merchants and buyers set up. You can combine it with lightning talks, food and music. Help people create the parallel economy themselves!
