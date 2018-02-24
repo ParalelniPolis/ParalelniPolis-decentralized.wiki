@@ -8,6 +8,8 @@ Welcome to the ParalelniPolis-decentralized wiki!
 
 [[Flow of the people]]
 
+[Cypherpunks and cryptoanarchists](https://github.com/tombusby/cypherpunk-research)
+
 ## Space
 
 [[How to find the right space]]
