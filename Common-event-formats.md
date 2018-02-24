@@ -31,3 +31,7 @@ Bring your infectious enthusiasm to an audience with a short attention span! Dis
 ## Crypto Flea market
 
 Run your own decentralized crypto market? Accept only cryptos, help merchants and buyers set up. You can combine it with lightning talks, food and music. Help people create the parallel economy themselves!
+
+## Networking
+
+Usually combined with Lightning talks or any other type of event, it is something like a group speed-dating. The moderator encourages people to find groups of 3-7 people where they know as little people as possible and talk about some interesting questions, up to three questions can be asked ("Do you like crypto? Why?", "What does freedom mean to you?", "What do you do?"). When everyone answers, the group can talk and after a fixed time, the groups should shuffle.
