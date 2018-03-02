@@ -2,6 +2,8 @@
 
 [[images/pp-flow-of-people.png]]
 
+[[images/pp-flow-of-people-new.png]]
+
 Our goal is showing and growing parallel polis - a world that is parallel to current society. How do we make an impact?
 
 We believe that it is more about finding the right people than about persuading them. So instead of convincing them about anything, we should show them.
